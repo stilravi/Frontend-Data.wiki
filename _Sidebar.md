@@ -2,5 +2,5 @@
 * [De opdracht]
 * [Rubric]
 
-# 🎨 SVG Uitproberen
+# 🎨 Scaled Vector Graphics (SVG)
 * [SVG Uitproberen](SVG-Uitproberen)
