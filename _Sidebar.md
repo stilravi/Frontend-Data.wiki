@@ -4,3 +4,6 @@
 
 # 🎨 Scaled Vector Graphics
 * [SVG Uitproberen](SVG-Uitproberen)
+
+# 📅 Logboek
+* [Logboek](Logboek)
