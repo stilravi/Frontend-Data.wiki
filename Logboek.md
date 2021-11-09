@@ -4,5 +4,5 @@ In dit logboek beschrijf ik per dag verschillende onderdelen zoals bijvoorbeeld 
 
 **Datum** | **Beschrijving**
 --- | ---
-Maandag:<br/> 08-11-2021 | <p><ul><li>Introductie van Vincent over Frontend Data en presentatie.</li><li>Uitleg gekregen over SVG's en D3js.</li><li>Oefeningen gedaan met SVG om door te hebben hoe SVG's precies werken en wat je er allemaal mee kan. Deze oefeningen zijn te vinden op de [SVG oefeningen](Link) pagina.</li><li>Nieuwe Github Repo aangemaakt voor het vak Frontend Data en Logboek aangemaakt en deze up to date houden.</li></ul></p>
+Maandag:<br/> 08-11-2021 | <p><ul><li>Introductie van Vincent over Frontend Data en presentatie.</li><li>Uitleg gekregen over SVG's en D3js.</li><li>Oefeningen gedaan met SVG om door te hebben hoe SVG's precies werken en wat je er allemaal mee kan. Deze oefeningen zijn te vinden op de [SVG oefeningen](SVG-Uitproberen) pagina.</li><li>Nieuwe Github Repo aangemaakt voor het vak Frontend Data en Logboek aangemaakt en deze up to date houden.</li></ul></p>
 Dinsdag:<br/> 09-11-2021 | <p><ul><li></li></ul></p>
