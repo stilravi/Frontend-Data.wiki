@@ -1,4 +1,5 @@
 # 📄 Algemeen
+* [Home](Home)
 * [De opdracht](De-opdracht)
 * [Rubric](Rubric)
 
