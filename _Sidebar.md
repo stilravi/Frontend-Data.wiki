@@ -1,6 +1,6 @@
 # 📄 Algemeen
-* [De opdracht]
-* [Rubric]
+* [De opdracht](De-opdracht)
+* [Rubric](Rubric)
 
 # 🎨 Scaled Vector Graphics
 * [SVG Uitproberen](SVG-Uitproberen)
