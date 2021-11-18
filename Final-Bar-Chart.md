@@ -20,4 +20,4 @@ const svg = d3
   .attr("height", height + margin.top + margin.bottom)
 ```
 
-Met ```.select("#chart")``` geef ik aan dat het ```<section id="chart">``` geselecteerd moet worden en dat hier vervolgens met ```.append("svg")``` een ```<svg>``` in aangemaakt moet worden. Daarna geef ik met ```.attr``` de width en height mee met de bijbehorende margins. Deze heb ik eerder hierboven al gedefinieerd.
+Met ```.select("#chart")``` geef ik aan dat het ```<section id="chart">``` element in de HTML geselecteerd moet worden en dat hier vervolgens met ```.append("svg")``` een ```<svg>``` in aangemaakt moet worden. Daarna geef ik met ```.attr``` de width en height mee met de bijbehorende margins. Deze heb ik eerder hierboven al gedefinieerd.
