@@ -39,7 +39,7 @@ Vervolgens ben ik weer net als in de Tutorial de X en Y as gaan toevoegen met sc
         .range([margin.left, width - margin.right])
         .padding(0.1)
 
-    const y = d3.scaleLinear()
+const y = d3.scaleLinear()
         .domain([0, 20])
         .range([height - margin.bottom, margin.top])
 ```
