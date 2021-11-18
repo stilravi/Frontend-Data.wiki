@@ -29,4 +29,18 @@ d3.json('https://api.punkapi.com/v2/beers').then((data) => {
 });
 ```
 
-Doordat ik bij beide schalen gebruik maak van ```javascript .domain(d3.extent(data, d=> d.abv))```
+Doordat ik bij beide schalen gebruik maak van ```.domain(d3.extent(data, d=> d.abv))``` pakt D3 automatisch het hoogste getal uit de aangeleverde Data en hoef je dus niet handmatig telkens het grootste getal in te voeren bijvoorbeeld.
+
+Voor de rest geef ik met het volgende stukje code aan dat de Data in de ```<circle>``` elementen geladen moet worden en dat dit dan het alchohol percentage uit de data is (d.abv).
+
+```javascript
+   d3.select('#wrapper')
+        .selectAll('circle')
+        .data(data)
+        .join('circle')
+        .attr('r', d => sqrtScale(d.abv))
+        .attr('cx', d => linearScale(d.abv))
+```
+
+Uiteindelijk ziet het er dan zo uit:
+![](https://github.com/stilravi/Frontend-Data/blob/main/_wiki/03-scaling.png)
