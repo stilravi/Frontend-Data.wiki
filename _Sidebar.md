@@ -7,7 +7,7 @@
 * [SVG Uitproberen](SVG-Uitproberen)
 
 # ⌨️ D3 Oefeningen
-* [D3 Tutorial]
+* [D3 Tutorial](D3-Tutorial)
 * [Scaling]
 * [Bar Chart Tutorial]
 
