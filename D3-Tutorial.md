@@ -34,3 +34,43 @@ const g = svg.append("g").attr("transform", `translate(${margin.left},${margin.t
 let data
 const bar_height = 50
 ```
+
+<br/>
+
+Toen was het tijd om de API te gaan koppelen. D3 heeft een eigen Fetch die je hiervoor kunt gebruiken. Dit heb ik op de volgende manier gedaan:
+
+```javascript
+d3.json('https://api.punkapi.com/v2/beers').then((json) => {
+  data = json;
+  console.log(data)
+  update(data);
+});
+
+```
+
+<br/>
+
+Als laatste was het de bedoeling dat de Data uit de API omgezet wordt naar de breedte van de Bars in de Bar Chart SVG. Dit heb ik met het volgende stukje code uit de Tutorial gedaan:
+
+```javascript
+function update(new_data) {
+    const rect = g
+        .selectAll("rect")
+        .data(new_data)
+        .join(
+            (enter) => {
+                const rect_enter = enter.append('rect').attr('x', 0)
+                rect_enter.append('title')
+                console.log(rect_enter)
+                return rect_enter
+            },
+            (update) => update,
+            (exit) => exit.remove()
+        );
+    rect
+        .attr("height", bar_height)
+        .attr("width", (d) => d.abv * 20)
+        .attr("y", (d, i) => i * (bar_height + 5))
+}
+
+```
