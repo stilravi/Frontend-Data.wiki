@@ -13,7 +13,7 @@
 
 # 📊 Bar Chart
 * [Data](Data)
-* [Final Bar Chart]
+* [Final Bar Chart](Final-Bar-Chart)
 
 # 📅 Logboek
 * [Logboek](Logboek)
