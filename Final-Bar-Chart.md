@@ -87,3 +87,18 @@ const colorScale = d3.scaleSequential(d3.interpolateRgb("#a8c0ff", "#3A4FCF")).d
 <br/>
 
 Eerlijk gezegd weet ik niet helemaal tot in detail hoe dit precies werkt maar ik geef aan met ```d3.interpolateRgb``` dat hij de kleuren van ```("#a8c0ff", "#3A4FCF")``` moet pakken als kleuren voor de schaal. 
+
+<br/>
+
+Nu ik de SVG gemaakt heb. Groups heb toegevoegd en de X en Y assen bepaald heb is het tijd om de Data in te laden. Dit heb ik gedaan doormiddel van de D3 Fetch functie die D3 zelf gebruikt. Dit heb ik op de volgende manier gedaan:
+
+```javascript 
+d3.json('https://api.punkapi.com/v2/beers').then((json) => {
+  data = json
+  update(data)
+});
+```
+
+<br/>
+
+In deze Fetch functie geef ik aan dat hij de Data uit de desbetreffende URL moet halen en vervolgens de JSON data opslaat in de ```data```. Hierna wordt de ```update(data)``` functie uitgevoerd waar ik hieronder meer over uitleg.
