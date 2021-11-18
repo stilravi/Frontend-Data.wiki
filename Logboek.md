@@ -14,3 +14,11 @@ Donderdag:<br/> 11-11-2021 | <p><ul><li>Presentatie over D3 Transitions en wat j
 Vrijdag:<br/> 12-11-2021 | <p><ul><li>Presentatie over meerdere soorten grafieken. Hier ging het over Scatterplots, Linecharts en Piecharts.</li><li>Ook gaf Suwi een leuke JavaScript quiz over verschillende JavaScript onderdelen.</li><li>Ik heb een nieuwe Bar Chart tutorial gevolgd die me erg geholpen heeft. De resultaten hiervan zijn op [deze pagina](https://github.com/stilravi/Frontend-Data/wiki/Bar-Chart-Tutorial) in de Wiki te vinden.</li><li>Begin gemaakt aan de eindopdracht en de Wiki aanvullen en indelen.</li><li>Logboek up to date houden.</li></ul></p>
 
 Maandag:<br/> 15-11-2021 | <p><ul><li>Presentatie in de ochtend.</li><li>Verder gegaan met de Bar Chart Tutorial</li><li>Begonnen aan de Eindopdracht en ik heb hier al best veel dingen voor gedaan.</li><li>Logboek up to date houden.</li></ul></p>
+
+Dinsdag:<br/> 16-11-2021 | <p><ul><li>Deze dag waren er geen lessen en heb ik de hele dag kunnen zitten aan de eindopdracht.</li><li>Het is me gelukt om een Bar Chart te maken waarin de Data uit een gekozen API komt.</li><li>Documentatie bijhouden.</li><li>Logboek up to date houden.</li></ul></p>
+
+Woensdag:<br/> 17-11-2021 | <p><ul><li>Presentatie van Vincent over hoe je Custom SVG shapes kunt maken met D3.</li><li>Deze dag heb ik verder gewerkt aan mijn eindopdracht en de documentatie die erbij hoort.</li><li>Ik heb mij grotendeels gefocust op het er mooi uit laten zien van de Bar Chart.</li><li>Documentatie en Logboek up to daten houden.</li></ul></p>
+
+Donderdag:<br/> 17-11-2021 | <p><ul><li>Presentatie over hoe je meerdere visualisaties kunt gebruiken.</li><li>Verder heb ik deze dag alles kunnen afronden omdat alles voor 17:00 ingeleverd moest worden.</li><li>Logboek up to date houden</li></ul></p>
+
+Vrijdag:<br/> 18-11-2021 | <p><ul><li>Deze dag is het assessment gesprek.</li></ul></p>
