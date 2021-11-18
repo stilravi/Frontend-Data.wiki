@@ -14,3 +14,23 @@ const margin = { top: 40, bottom: 10, left: 120, right: 20 }
 const width = 800 - margin.left - margin.right
 const height = 1600 - margin.top - margin.bottom
 ```
+
+Omdat ik die margin, width en height daar al bepaal kan ik dit laten gebruiken in het maken van de Bar Chart en kan D3 automatisch bepaalde dingen uitrekenen. Vervolgens ben ik de SVG gaan maken waarin de Bar Chart uiteindelijk moet komen. Dit heb ik met het volgende stukje code gedaan:
+
+```javascript
+const svg = d3
+    .select("body")
+    .append("svg")
+    .attr("width", width + margin.left + margin.right)
+    .attr("height", height + margin.top + margin.bottom)
+```
+
+<br/>
+
+Met het bovenstaande stukje code is de ```<svg>``` wel aangemaakt maar is er nog niks in te vinden. Dit komt omdat de Data nog ingeladen moet worden en vervolgens gezet moet worden in de ```<svg>```. Ik heb eerst nog een ```<g>``` (group) toegevoegd aan de SVG en heb hier vervolgens een transform op toegepast zodat aan de bovenkant en de linkerkant de juiste margins zitten. Ook heb ik de hoogte van elke Bar bepaald. Dit heb ik met het volgende stuk code gedaan:
+
+```javascript
+const g = svg.append("g").attr("transform", `translate(${margin.left},${margin.top})`)
+let data
+const bar_height = 50
+```
