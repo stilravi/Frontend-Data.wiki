@@ -28,3 +28,5 @@ d3.json('https://api.punkapi.com/v2/beers').then((data) => {
         // .attr("y", (d, i) => i * (bar_height + 5))
 });
 ```
+
+Doordat ik bij beide schalen gebruik maak van ```javascript .domain(d3.extent(data, d=> d.abv))```
