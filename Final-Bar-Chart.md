@@ -72,3 +72,12 @@ const g_yaxis = g.append("g").attr("class", "y axis")
 
 <br/>
 
+Hierin geef ik onder andere aan met ```.scale(xscale)``` en ```.scale(yscale)``` dat de schalen gepakt moet worden voor de assen die ik eerder al bepaald heb.
+
+<br/>
+
+Omdat ik ook een kleur wil gaan toevoegen aan de Bar Chart heb ik gebruik gemaakt van de Color Scale functies die D3 bezit. Ik heb hiervoor het volgende stukje code getypt:
+
+```javascript
+const colorScale = d3.scaleSequential(d3.interpolateRgb("#a8c0ff", "#3A4FCF")).domain([0,25])
+```
