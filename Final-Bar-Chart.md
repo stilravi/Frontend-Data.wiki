@@ -83,3 +83,7 @@ Omdat ik ook een kleur wil gaan toevoegen aan de Bar Chart heb ik gebruik gemaak
 ```javascript
 const colorScale = d3.scaleSequential(d3.interpolateRgb("#a8c0ff", "#3A4FCF")).domain([0,25])
 ```
+
+<br/>
+
+Eerlijk gezegd weet ik niet helemaal tot in detail hoe dit precies werkt maar ik geef aan met ```d3.interpolateRgb``` dat hij de kleuren van ```("#a8c0ff", "#3A4FCF")``` moet pakken als kleuren voor de schaal. 
