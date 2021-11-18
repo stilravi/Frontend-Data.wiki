@@ -13,6 +13,34 @@ Vervolgens ben ik net als in de andere Tutorials de width, height en margin van 
 
 ```javascript
 const width = 1200
-    const height = 700
-    const margin = { top: 50, bottom: 400, left: 0, right: 0 }
+const height = 700
+const margin = { top: 50, bottom: 400, left: 0, right: 0 }
 ```
+
+<br/>
+
+Vervolgens ben ik een ```<svg>```gaan genereren die in de HTML uiteindelijk verschijnt. Aan deze ```<svg>``` geef ik vervolgens een height, width en een viewBox mee. Hierbij worden de margins ook meegenomen van de SVG:
+
+```javascript
+const svg = d3.select('#d3-container')
+        .append('svg')
+        .attr('height', height - margin.top - margin.bottom)
+        .attr('width', width - margin.left - margin.right)
+        .attr("viewBox", [20, 20, width, height])
+```
+
+<br/>
+
+Vervolgens ben ik weer net als in de Tutorial de X en Y as gaan toevoegen met schalen. Dit heb ik op deze manier gedaan:
+
+```javascript
+ const x = d3.scaleBand()
+        .domain(d3.range(data.length))
+        .range([margin.left, width - margin.right])
+        .padding(0.1)
+
+    const y = d3.scaleLinear()
+        .domain([0, 20])
+        .range([height - margin.bottom, margin.top])
+```
+
