@@ -12,7 +12,7 @@
 * [Bar Chart Tutorial](Bar-Chart-Tutorial)
 
 # 📊 Bar Chart
-* [Data]
+* [Data](Data)
 * [Final Bar Chart]
 
 # 📅 Logboek
