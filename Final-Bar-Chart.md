@@ -78,6 +78,8 @@ Hierin geef ik onder andere aan met ```.scale(xscale)``` en ```.scale(yscale)```
 
 Omdat ik ook een kleur wil gaan toevoegen aan de Bar Chart heb ik gebruik gemaakt van de Color Scale functies die D3 bezit. Ik heb hiervoor het volgende stukje code getypt:
 
+<br/>
+
 ```javascript
 const colorScale = d3.scaleSequential(d3.interpolateRgb("#a8c0ff", "#3A4FCF")).domain([0,25])
 ```
