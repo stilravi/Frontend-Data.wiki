@@ -45,7 +45,30 @@ Hiermee geef ik dus aan met ```.append(g)``` dat ik een group (g) wil toevoegen 
 <br/>
 
 Vervolgens ben ik de Scale gaan bepalen voor de X en Y axis (as). Dit heb ik als volgt gedaan:
+
+<br/>
+
 ```javascript
 const xscale = d3.scaleLinear().range([0, width])
 const yscale = d3.scaleBand().rangeRound([0, height]).paddingInner(0.4)
 ```
+
+<br/>
+
+Doormiddel van ```d3.scaleLinear()``` geef ik aan dat de X as een lineaire schaal moet hebben en met ```d3.scaleBand()``` geef ik aan dat de Y as de Band Scale moet gebruiken.
+
+<br/>
+
+Vervolgens ben ik de X en Y as gaan opzetten met het volgende stuk code:
+
+<br/>
+
+```javascript
+const xaxis = d3.axisTop().scale(xscale).tickSizeOuter([0])
+const g_xaxis = g.append("g").attr("class", "x axis")
+const yaxis = d3.axisLeft().scale(yscale).tickSizeOuter([0])
+const g_yaxis = g.append("g").attr("class", "y axis")
+```
+
+<br/>
+
