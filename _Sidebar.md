@@ -17,4 +17,4 @@
 
 # 📅 Logboek
 * [Logboek](Logboek)
-* [Wat zou ik nog meer willen doen?]
+* [Wat zou ik nog meer willen doen?](Wat-zou-ik-nog-meer-willen-doen)
