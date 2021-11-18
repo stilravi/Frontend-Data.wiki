@@ -74,3 +74,7 @@ function update(new_data) {
 }
 
 ```
+
+<br/>
+
+**Note: In de nieuwste versie van D3 is het niet perse nodig om enter(), update() en exit() te gebruiken en kan dit ook opgelost worden door alleen .join te gebruiken.**
