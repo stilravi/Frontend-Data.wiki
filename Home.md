@@ -1,3 +1,6 @@
+# Frontend Data - Wiki
+Dit is de Wiki Documentatie van de afgelopen twee weken van het vak Frontend Data. In deze Wiki beschrijf is alle onderdelen waaraan ik gezeten heb de afgelopen twee weken en licht ik code toe die ik geschreven heb. Ook is er een Logboek te vinden waar ik kort en bondig beschrijf wat ik per dag gedaan heb. Hieronder is een inhoudsopgave te zien van deze Wiki.
+
 # 📄 Algemeen
 * [Home](Home)
 * [De opdracht](De-opdracht)
