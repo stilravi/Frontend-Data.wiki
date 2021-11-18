@@ -1,1 +1,1 @@
-Tekst
+Op Youtube heb ik nog een andere Bar Chart tutorial gevonden. Deze tutorial legt nog eens alle basis dingen van D3 uit en legt stap voor stap uit hoe iets precies moet. Omdat ik nog niet helemaal goed me weg kon vinden in D3.js ben ik deze tutorial gaan volgen en ben ik live mee gaan typen. Dit is de tutorial [Making a Bar Chart Graph](https://www.youtube.com/watch?v=BDpBAFvdjYo&t=334s&ab_channel=KrisFoster) van Kris Foster.
