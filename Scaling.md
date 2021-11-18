@@ -2,6 +2,8 @@ Na het uitproberen van D3 en het meetypen van de eerste tutorial hebben wij coll
 
 Ik ben gaan oefenen met wat code die ik vanuit de Codepen van Vincent heb gehaald. Deze heb ik vervolgens aan mijn API gekoppeld en hier ben ik een paar schalen op gaan toepassen. De Code van deze oefening ziet er als volgt uit:
 
+<br/>
+
 ```javascript
 d3.json('https://api.punkapi.com/v2/beers').then((data) => {
     
@@ -29,9 +31,13 @@ d3.json('https://api.punkapi.com/v2/beers').then((data) => {
 });
 ```
 
+<br/>
+
 Doordat ik bij beide schalen gebruik maak van ```.domain(d3.extent(data, d=> d.abv))``` pakt D3 automatisch het hoogste getal uit de aangeleverde Data en hoef je dus niet handmatig telkens het grootste getal in te voeren bijvoorbeeld.
 
 Voor de rest geef ik met het volgende stukje code aan dat de Data in de ```<circle>``` elementen geladen moet worden en dat dit dan het alchohol percentage uit de data is (d.abv).
+
+<br/>
 
 ```javascript
    d3.select('#wrapper')
@@ -42,5 +48,9 @@ Voor de rest geef ik met het volgende stukje code aan dat de Data in de ```<circ
         .attr('cx', d => linearScale(d.abv))
 ```
 
+<br/>
+
 Uiteindelijk ziet het er dan zo uit:
+<br/>
+
 ![](https://github.com/stilravi/Frontend-Data/blob/main/_wiki/03-scaling.png)
