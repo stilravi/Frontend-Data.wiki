@@ -38,4 +38,14 @@ Vervolgens ben ik een group (g) gaan toevoegen in de ```<svg>`` waaraan ik vervo
 const g = svg.append("g").attr("transform", `translate(${margin.left},${margin.top})`)
 ```
 
+<br/>
+
 Hiermee geef ik dus aan met ```.append(g)``` dat ik een group (g) wil toevoegen aan de SVG. Daarna geef ik met ```.atrr``` de transform mee waar ik het hierboven net over heb gehad.
+
+<br/>
+
+Vervolgens ben ik de Scale gaan bepalen voor de X en Y axis (as). Dit heb ik als volgt gedaan:
+```javascript
+const xscale = d3.scaleLinear().range([0, width])
+const yscale = d3.scaleBand().rangeRound([0, height]).paddingInner(0.4)
+```
