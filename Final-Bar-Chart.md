@@ -178,4 +178,35 @@ const rect = g
 
 Als eerste selecteer ik met ```.selectAll('rect')``` alle ```<rect>``` elementen in de ```<svg>```. Hierna geef ik aan met ```.data(data)``` dat de data gebruikt moet worden die ik eerder uit de API gehaald heb met de D3 Fetch. Vervolgens geef ik aan met ```.join('rect')``` dat deze data de ```<rect>``` elementen in moet gaan die in de ```<svg>``` staan. Vervolgens voeg ik nog een transition toe met ```.transition()``` zodat dit er mooier uit ziet als het geladen wordt. 
 
-Daarna voeg ik wat attributen toe aan de ```<rect>``` met ```.attr```. Dit zijn onder andere de height en width van de ```<rect>```. Hierbij geef ik aan dat hiervoor de Data gebruikt moet worden die uit de API komt. Als laatste geef ik met ```.attr('fill', (d,i) => colorScale(i))``` aan dat de color scale toegevoegd moet worden die ik eerder gedefineerd heb.
+Daarna voeg ik wat attributen toe aan de ```<rect>``` met ```.attr```. Dit zijn onder andere de height en width van de ```<rect>```. Hierbij geef ik aan dat hiervoor de Data gebruikt moet worden die uit de API komt. Als laatste geef ik met ```.attr('fill', (d,i) => colorScale(i))``` aan dat de color scale toegevoegd moet worden die ik eerder gedefineerd heb. Uiteindelijk zorgt dit stuk code er dus voor dat alle Data die ik ophaal verwerkt wordt op de juiste manier in de SVG.
+
+<br/>
+
+Als laatste heb ik nog een Filter functie toegevoegd. Deze Filter functie heb ik overgenomen van een Tutorial en vervolgens een beetje aangepast om het overeen te laten komen met mijn uitwerking. Deze code is afkomstig van [deze tutorial](https://github.com/sgratzl/d3tutorial/blob/main/README.md).
+
+De Code van deze Filter Functie ziet er als volgt uit:
+
+<br/>
+
+```javascript
+// Filter option (This Code is from a Tutorial)
+// https://github.com/sgratzl/d3tutorial/blob/main/README.md)
+d3.select("#filter-beers-only").on("change", function () {
+  // This will be triggered when the user selects or unselects the checkbox
+  const checked = d3.select(this).property("checked")
+  if (checked === true) {
+    // Checkbox was just checked
+
+    // Keep only data element whose alchohol percentage (abv) is under 8
+    const filtered_data = data.filter((d) => d.abv < 8)
+
+    update(filtered_data) // Update the chart with the filtered data
+  } else {
+    // Checkbox was just unchecked
+    update(data) // Update the chart with all the data we have
+  }
+})
+```
+
+<br/>
+
