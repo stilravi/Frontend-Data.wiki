@@ -27,3 +27,15 @@ const svg = d3
 <br/>
 
 Met ```.select("#chart")``` geef ik aan dat het ```<section id="chart">``` element in de HTML geselecteerd moet worden en dat hier vervolgens met ```.append("svg")``` een ```<svg>``` in aangemaakt moet worden. Daarna geef ik met ```.attr``` de width en height mee met de bijbehorende margins. Deze heb ik eerder hierboven al gedefinieerd.
+
+<br/>
+
+Vervolgens ben ik een group (g) gaan toevoegen in de ```<svg>`` waaraan ik vervolgens een transform kan meegeven waardoor de ```<svg>``` goed op zijn plek komt te staan en waar de ```margin.left``` en ```margin.top``` meegenomen worden. Dit heb ik met de volgende code gedaan:
+
+<br/>
+
+```javascript
+const g = svg.append("g").attr("transform", `translate(${margin.left},${margin.top})`)
+```
+
+Hiermee geef ik dus aan met ```.append(g)``` dat ik een group (g) wil toevoegen aan de SVG. Daarna geef ik met ```.atrr``` de transform mee waar ik het hierboven net over heb gehad.
