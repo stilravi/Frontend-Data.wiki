@@ -92,6 +92,8 @@ Eerlijk gezegd weet ik niet helemaal tot in detail hoe dit precies werkt maar ik
 
 Nu ik de SVG gemaakt heb. Groups heb toegevoegd en de X en Y assen bepaald heb is het tijd om de Data in te laden. Dit heb ik gedaan doormiddel van de D3 Fetch functie die D3 zelf gebruikt. Dit heb ik op de volgende manier gedaan:
 
+<br/>
+
 ```javascript 
 d3.json('https://api.punkapi.com/v2/beers').then((json) => {
   data = json
