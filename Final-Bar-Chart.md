@@ -104,3 +104,56 @@ d3.json('https://api.punkapi.com/v2/beers').then((json) => {
 <br/>
 
 In deze Fetch functie geef ik aan dat hij de Data uit de desbetreffende URL moet halen en vervolgens de JSON data opslaat in de ```data```. Hierna wordt de ```update(data)``` functie uitgevoerd waar ik hieronder meer over uitleg.
+
+<br/>
+
+Zoals ik hierboven al noem wordt er een functie genaamd ```update(data)``` uitgevoerd. Deze functie zorgt ervoor dat de Data uit de API uiteindelijk wordt ingeladen in de ```svg``` die ik eerder aangemaakt heb. Ik laat hieronder eerst de gehele functie zien en daarna beschrijf ik de verschillende onderdelen die in deze functie staan:
+
+<br/>
+
+```javascript
+function update(data) {
+  //Update the scales
+  xscale.domain([0, d3.max(data, (d) => d.abv)])
+  yscale.domain(data.map((d) => d.name))
+  
+  //Render the axis
+  g_xaxis.transition().call(xaxis)
+  g_yaxis.transition().call(yaxis)
+
+  // Render the chart with new data
+  const rect = g
+      .selectAll('rect')
+      .data(data, (d) => d.name)
+      .join('rect')
+      .transition()
+      .attr('height', yscale.bandwidth())
+      .attr('width', (d) => xscale(d.abv))
+      .attr('y', (d) => yscale(d.name))
+      .attr('fill', (d,i) => colorScale(i))
+}
+```
+
+<br/>
+
+Aan het begin van deze functie geeft ik aan dat aan de ```xscale``` het alcoholpercentage (abv) van een biertje toegevoegd moet worden en dat aan de ```yscale``` de naam van het biertje toegevoegd moet worden. Dit doe ik met dit stukje code:
+
+<br/>
+
+```javascript
+xscale.domain([0, d3.max(data, (d) => d.abv)])
+yscale.domain(data.map((d) => d.name))
+```
+
+<br/>
+
+Vervolgens render ik de ```g_xaxis``` en ```g_yaxis``` op de volgende manier. Hier heb ik ook een ```.transition()``` toegevoegd zodat dit er gebruikersvriendelijker uit ziet:
+
+<br/>
+
+```javascript
+g_xaxis.transition().call(xaxis)
+g_yaxis.transition().call(yaxis)
+```
+
+<br/>
