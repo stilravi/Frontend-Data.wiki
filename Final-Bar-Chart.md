@@ -212,5 +212,7 @@ d3.select("#filter-beers-only").on("change", function () {
 
 Uiteindelijk is de volgende Bar Chart dus het eindresultaat. Hierbij is de filter functie helemaal werkend en wordt alle data live opgehaald uit de API:
 
-![](https://github.com/stilravi/Frontend-Data/blob/main/_wiki/00-overview.png)
+<br/>
 
+![](https://github.com/stilravi/Frontend-Data/blob/main/_wiki/00-overview.png)
+[Live Demo - Bar Chart](https://stilravi.github.io/Frontend-Data/02-BarChart/index.html)
