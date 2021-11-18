@@ -78,3 +78,9 @@ function update(new_data) {
 <br/>
 
 **Note: In de nieuwste versie van D3 is het niet perse nodig om enter(), update() en exit() te gebruiken en kan dit ook opgelost worden door alleen .join te gebruiken.**
+
+<br/>
+
+In de Browser zag het er uiteindelijk als volgt uit. De Data uit de API is nu verwerkt als de lengte van de Bars:
+
+![](https://github.com/stilravi/Frontend-Data/blob/main/_wiki/02-barchart.png)
