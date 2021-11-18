@@ -157,3 +157,25 @@ g_yaxis.transition().call(yaxis)
 ```
 
 <br/>
+
+Met het volgende stuk code zorg ik ervoor dat de Data ingeladen wordt in het ```svg``` element. Dit ziet er als volgt uit:
+
+<br/>
+
+```javascript
+const rect = g
+  .selectAll('rect')
+  .data(data, (d) => d.name)
+  .join('rect')
+  .transition()
+  .attr('height', yscale.bandwidth())
+  .attr('width', (d) => xscale(d.abv))
+  .attr('y', (d) => yscale(d.name))
+  .attr('fill', (d,i) => colorScale(i))
+```
+
+<br/>
+
+Als eerste selecteer ik met ```.selectAll('rect')``` alle ```<rect>``` elementen in de ```<svg>```. Hierna geef ik aan met ```.data(data)``` dat de data gebruikt moet worden die ik eerder uit de API gehaald heb met de D3 Fetch. Vervolgens geef ik aan met ```.join('rect')``` dat deze data de ```<rect>``` elementen in moet gaan die in de ```<svg>``` staan. Vervolgens voeg ik nog een transition toe met ```.transition()``` zodat dit er mooier uit ziet als het geladen wordt. 
+
+Daarna voeg ik wat attributen toe aan de ```<rect>``` met ```.attr```. Dit zijn onder andere de height en width van de ```<rect>```. Hierbij geef ik aan dat hiervoor de Data gebruikt moet worden die uit de API komt. Als laatste geef ik met ```.attr('fill', (d,i) => colorScale(i))``` aan dat de color scale toegevoegd moet worden die ik eerder gedefineerd heb.
