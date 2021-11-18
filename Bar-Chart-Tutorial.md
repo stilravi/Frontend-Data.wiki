@@ -44,3 +44,45 @@ const y = d3.scaleLinear()
         .range([height - margin.bottom, margin.top])
 ```
 
+<br/>
+
+Daarna is het de bedoeling dat de Data die ik had uiteindelijk in de SVG terecht komt op de X en Y assen onder andere. Dit heb ik met het volgende stuk code gedaan:
+
+```javascript
+svg
+        .append('g')
+        .selectAll('rect')
+        .data(data.sort((a, b) => d3.descending(a.score, b.score))) // Zorgt voor Sorteren van de bars
+        .join('rect')
+            .attr('x', (d, i) => x(i))
+            .attr('y', (d) => y(d.abv))
+            .attr('height', d => y(0) - y(d.abv))
+            .attr('width', x.bandwidth())
+```
+
+<br/>
+
+Als laatste heb ik nog twee functies geschreven voor de X en Y as die de eigenschappen van de Data daar uiteindelijk laten zien en ervoor zorgen dat de X en Y assen ook daadwerkelijk aangeroepen worden. Dit ziet er zo uit:
+
+```javascript
+    function yAxis(g) {
+        g.attr("transform", `translate(${margin.left}, 0)`)
+            .call(d3.axisLeft(y).ticks(null, data.format))
+            .attr("font-size", '20px')
+        }
+        
+    function xAxis(g) {
+    g.attr("transform", `translate(0,${height + 10 - margin.bottom})`)
+        .call(d3.axisBottom(x).tickFormat(i => data[i].name))
+        .attr("font-size", '20px')
+    }
+            
+    svg.append("g").call(xAxis)
+    svg.append("g").call(yAxis)
+```
+
+<br/>
+
+Uiteindelijk is het eindresultaat dat alle biertjes te zien zijn in een platte Bar Chart met hun alchohol percentage:
+
+![](https://github.com/stilravi/Frontend-Data/blob/main/_wiki/04-bartutorial.png)
