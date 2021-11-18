@@ -5,7 +5,10 @@ Als eerste ben ik voor deze Tutorial natuurlijk de D3.js Library in gaan laden. 
 <script src="https://d3js.org/d3.v7.js" charset="utf-8"></script>
 ```
 
+<br/>
+
 Vervolgens werd in de Tutorial uitgelegd dat het (vaak) een standaard is om de margin, width en height vast te leggen als variabelen in D3. Dit heb ik op de volgende manier gedaan:
+
 ```javascript
 const margin = { top: 40, bottom: 10, left: 120, right: 20 }
 const width = 800 - margin.left - margin.right
