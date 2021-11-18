@@ -2,6 +2,8 @@ Nadat ik een aantal Tutorials en oefeningen gedaan heb met D3 en SVG's is het ti
 
 Als aller eerste ben ik begonnen met het definiëren van de ```margin```, ```width``` en ```height``` van de Bar Chart. Dit heb ik in variabelen gedaan zodat D3 hier makkelijk mee aan de slag kan voor berekeningen etc. Dit heb ik op de volgende manier gedaan:
 
+<br/>
+
 ```javascript
 const margin = { top: 40, bottom: 10, left: 300, right: 20 }
 const width = 850 - margin.left - margin.right
@@ -12,6 +14,8 @@ const height = 600 - margin.top - margin.bottom
 
 Nadat ik de margin, width en height bepaald heb ben ik het ```<svg>``` element gaan aanmaken en heb ik hier meerdere attributen aan meegegeven. Dit heb ik gedaan met het volgende stukje code:
 
+<br/>
+
 ```javascript
 const svg = d3
   .select("#chart")
@@ -19,5 +23,7 @@ const svg = d3
   .attr("width", width + margin.left + margin.right)
   .attr("height", height + margin.top + margin.bottom)
 ```
+
+<br/>
 
 Met ```.select("#chart")``` geef ik aan dat het ```<section id="chart">``` element in de HTML geselecteerd moet worden en dat hier vervolgens met ```.append("svg")``` een ```<svg>``` in aangemaakt moet worden. Daarna geef ik met ```.attr``` de width en height mee met de bijbehorende margins. Deze heb ik eerder hierboven al gedefinieerd.
