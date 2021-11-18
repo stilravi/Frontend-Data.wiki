@@ -8,7 +8,7 @@
 
 # ⌨️ D3 Oefeningen
 * [D3 Tutorial](D3-Tutorial)
-* [Scaling]
+* [Scaling](Scaling)
 * [Bar Chart Tutorial]
 
 # 📊 Bar Chart
