@@ -1,0 +1,1 @@
+Na het uitproberen van D3 en het meetypen van de eerste tutorial hebben wij college gehad over Scaling in D3. Dit is best belangrijk omdat er vaak in Datavisualisaties gebruik gemaakt wordt van veel verschillende soorten schalen. Nadat wij het college over Scaling gehad hebben ben ik gaan oefenen met wat oefeningen en Codepens die hiervoor bedoeld waren. 
