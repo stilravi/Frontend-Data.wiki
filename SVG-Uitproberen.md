@@ -60,3 +60,5 @@ svg #disco_x5F_eye path, svg #third_x5F_eye path {
     fill: #ff00f2;
 }
 ```
+
+Door deze CSS styling toe te voegen is de SVG nu in verschillende kleuren en worden de kleuren ook nog is geanimeerd door de CSS Animaties die ik heb toegevoegd. Hieronder is een afbeelding van het uiteindelijke resultaat te zien. **In het uiteindelijke resultaat animeren de kleuren ook alleen kan ik dit moeilijk op Github laten zien.***
